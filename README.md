@@ -1,4 +1,4 @@
-<a href="https://www.preshak.com.np/"><img src="./vision.svg?v=2" width="100%" alt="Preshak Bhattarai | Computer vision, AI and cybersecurity | Green Bay, WI" /></a>
+<a href="https://www.preshak.com.np/"><img src="https://raw.githubusercontent.com/preshack/preshack/89a9ac0b31d00ed05f948aae0564d7e2075ffce3/vision.svg" width="100%" alt="Preshak Bhattarai | Computer vision, AI and cybersecurity | Green Bay, WI" /></a>
 
 <p align="center"><a href="https://www.preshak.com.np/"><strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/preshak/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:preshak07@gmail.com">Email</a></p>
 
