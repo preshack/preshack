@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 338" width="1080" height="338">
+<title>Preshak Bhattarai • Computer vision and cybersecurity</title>
+<defs>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#544d47" stroke-width="1"/></pattern>
+<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#181719"/></pattern>
+<clipPath id="eye"><path d="M-160 0Q0 -164 160 0Q0 164 -160 0Z"/></clipPath>
+<style>
+text{font-family:monospace;font-weight:bold;letter-spacing:2px;fill:#faf2de;font-size:18px}
+.name{font: bold 113px Georgia,serif;letter-spacing:-5px}
+.scan{animation:scan 5s ease-in-out infinite alternate}.iris{animation:look 8s ease-in-out infinite}.ring{animation:spin 24s linear infinite}
+@keyframes scan{from{transform:translateY(-94px)}to{transform:translateY(94px)}}
+@keyframes look{0%,18%,100%{transform:translateX(0)}25%,42%{transform:translateX(-27px)}50%,65%{transform:translateX(19px)}75%{transform:translateX(0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.scan,.ring,.iris{animation:none}}
+</style></defs>
+<rect width="1080" height="338" fill="#151516"/>
+<path fill="url(#grid)" d="M650 0H1080V338H650Z"/>
+<rect x="40" y="27" width="16" height="16" fill="#ff503e"/><text x="70" y="42">@PRESHACK</text><text x="610" y="42" text-anchor="end">GREEN BAY, WI</text>
+<path d="M40 60H610M40 65H610M40 274H610" stroke="#faf2de"/>
+<text class="name" x="35" y="154">Preshak</text><text class="name" x="35" y="251">Bhattarai</text>
+<text x="40" y="311" style="font-size:21px;letter-spacing:1px">COMPUTER VISION <tspan fill="#ff5744">✦</tspan> AI <tspan fill="#ff5744">✦</tspan> CYBERSECURITY</text>
+<g transform="translate(865 169)">
+<g fill="none" stroke="#ff503e"><path stroke-width="3" d="M-182 -78V-116H-144M144 -116H182V-78M182 78V116H144M-144 116H-182V78"/><circle r="140" stroke-dasharray="1 6" stroke-width="7" class="ring"/><circle r="123" stroke-dasharray="60 10 2 10" class="ring"/></g>
+<g clip-path="url(#eye)"><rect x="-160" y="-85" width="320" height="170" fill="#faf2de"/><rect x="-160" y="-85" width="320" height="170" fill="url(#dots)"/>
+<g class="iris"><circle r="82" fill="#151516"/><circle r="72" fill="#ff503e"/><circle r="55" stroke="#151516" stroke-width="30" stroke-dasharray="1 2" fill="none" class="ring"/><circle r="39" stroke="#faf2de" stroke-width="2"/><circle r="21" cx="-19" cy="-21" fill="#faf2de"/><circle r="6" cx="19" cy="13" fill="#faf2de"/></g></g>
+<path d="M-160 0Q0 -164 160 0Q0 164 -160 0Z" fill="none" stroke="#faf2de" stroke-width="4"/>
+<g class="scan"><path d="M-189 0H189" stroke="#ff3828" stroke-width="11" opacity=".25"/><path d="M-189 0H189" stroke="#ff503e" stroke-width="3"/><path d="M-189 -6L-180 0L-189 6M189 -6L180 0L189 6" fill="#faf2de"/></g></g></svg>
