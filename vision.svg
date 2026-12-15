@@ -1,27 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 338" width="1080" height="338">
-<title>Preshak Bhattarai • Computer vision and cybersecurity</title>
-<defs>
-<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#544d47" stroke-width="1"/></pattern>
-<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#181719"/></pattern>
-<clipPath id="eye"><path d="M-160 0Q0 -164 160 0Q0 164 -160 0Z"/></clipPath>
-<style>
-text{font-family:monospace;font-weight:bold;letter-spacing:2px;fill:#faf2de;font-size:18px}
-.name{font: bold 113px Georgia,serif;letter-spacing:-5px}
-.scan{animation:scan 5s ease-in-out infinite alternate}.iris{animation:look 8s ease-in-out infinite}.ring{animation:spin 24s linear infinite}
-@keyframes scan{from{transform:translateY(-94px)}to{transform:translateY(94px)}}
-@keyframes look{0%,18%,100%{transform:translateX(0)}25%,42%{transform:translateX(-27px)}50%,65%{transform:translateX(19px)}75%{transform:translateX(0)}}
-@keyframes spin{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.scan,.ring,.iris{animation:none}}
-</style></defs>
-<rect width="1080" height="338" fill="#151516"/>
-<path fill="url(#grid)" d="M650 0H1080V338H650Z"/>
-<rect x="40" y="27" width="16" height="16" fill="#ff503e"/><text x="70" y="42">@PRESHACK</text><text x="610" y="42" text-anchor="end">GREEN BAY, WI</text>
-<path d="M40 60H610M40 65H610M40 274H610" stroke="#faf2de"/>
-<text class="name" x="35" y="154">Preshak</text><text class="name" x="35" y="251">Bhattarai</text>
-<text x="40" y="311" style="font-size:21px;letter-spacing:1px">COMPUTER VISION <tspan fill="#ff5744">✦</tspan> AI <tspan fill="#ff5744">✦</tspan> CYBERSECURITY</text>
-<g transform="translate(865 169)">
-<g fill="none" stroke="#ff503e"><path stroke-width="3" d="M-182 -78V-116H-144M144 -116H182V-78M182 78V116H144M-144 116H-182V78"/><circle r="140" stroke-dasharray="1 6" stroke-width="7" class="ring"/><circle r="123" stroke-dasharray="60 10 2 10" class="ring"/></g>
-<g clip-path="url(#eye)"><rect x="-160" y="-85" width="320" height="170" fill="#faf2de"/><rect x="-160" y="-85" width="320" height="170" fill="url(#dots)"/>
-<g class="iris"><circle r="82" fill="#151516"/><circle r="72" fill="#ff503e"/><circle r="55" stroke="#151516" stroke-width="30" stroke-dasharray="1 2" fill="none" class="ring"/><circle r="39" stroke="#faf2de" stroke-width="2"/><circle r="21" cx="-19" cy="-21" fill="#faf2de"/><circle r="6" cx="19" cy="13" fill="#faf2de"/></g></g>
-<path d="M-160 0Q0 -164 160 0Q0 164 -160 0Z" fill="none" stroke="#faf2de" stroke-width="4"/>
-<g class="scan"><path d="M-189 0H189" stroke="#ff3828" stroke-width="11" opacity=".25"/><path d="M-189 0H189" stroke="#ff503e" stroke-width="3"/><path d="M-189 -6L-180 0L-189 6M189 -6L180 0L189 6" fill="#faf2de"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="404" viewBox="0 0 1100 404">
+<title>Preshak Bhattarai — Linux, computer vision and cybersecurity</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#080d18"/></linearGradient><linearGradient id="accent"><stop stop-color="#52ffd0"/><stop offset="1" stop-color="#7dbaff"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#1a776d" stop-opacity=".52"/><stop offset="1" stop-color="#0a1220" stop-opacity="0"/></radialGradient>
+<clipPath id="type"><rect class="typing" x="240" y="67" width="225" height="40"/></clipPath></defs>
+<style>text{font:bold 24px 'DejaVu Sans Mono',monospace;fill:#e5ebf7}.mint{fill:#57f3c0}.muted{fill:#9aafca}.sky{fill:#8ac6ff}.tiny{font-size:19px}.name{font:bold 60px 'DejaVu Sans',sans-serif;letter-spacing:-2.6px}.typing{animation:type 9s steps(14,end) infinite}.blink{animation:blink 1.15s steps(2) infinite}.eyes{animation:eyes 5s infinite;transform-origin:0px 80px}.led{animation:led 2s ease-in-out infinite alternate}.net{animation:flow 4s linear infinite;stroke-dasharray:5 32}.float{animation:float 4s ease-in-out infinite alternate}
+@keyframes type{0%{width:0}21%,100%{width:225px}}@keyframes blink{50%{opacity:0}}@keyframes eyes{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.08)}}@keyframes led{from{opacity:.28}to{opacity:1}}@keyframes flow{to{stroke-dashoffset:-148}}@keyframes float{to{transform:translateY(-9px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1100" height="404" rx="20" fill="url(#bg)"/><path d="M0 52V20Q0 0 20 0H1080Q1100 0 1100 20V52" fill="#1b2536"/>
+<circle cx="32" cy="26" r="8" fill="#ff787e"/><circle cx="59" cy="26" r="8" fill="#ffcc69"/><circle cx="86" cy="26" r="8" fill="#55e6ae"/>
+<text x="550" y="33" text-anchor="middle" class="muted tiny">preshack@linux  ~  /bin/bash</text>
+<text x="40" y="98" class="mint">preshack <tspan class="sky">~</tspan> $</text><text x="241" y="98" clip-path="url(#type)">./about-me.sh</text>
+<text x="36" y="174" class="name">Preshak Bhattarai</text>
+<text x="40" y="218" fill="url(#accent)" style="fill:url(#accent);font-size:26px">AI · Computer Vision · Cybersecurity</text>
+<text x="40" y="278" class="muted">research<tspan x="201" fill="#edf4ff">Biometric security</tspan></text>
+<text x="40" y="317" class="muted">toolkit<tspan x="201" fill="#edf4ff">Python / PyTorch / OpenCV</tspan></text>
+<text x="40" y="372" class="mint">preshack <tspan class="sky">~</tspan> $</text><rect class="blink" x="242" y="350" width="14" height="26" fill="#57f3c0"/>
+<circle cx="878" cy="223" r="216" fill="url(#glow)"/>
+<g transform="translate(878 89)"><g fill="none" stroke="#316076" stroke-width="2"><path id="circuit" d="M-82 137H-153L-193 97V45M-58 105L-131 32V8M81 127H150L194 83V38M65 86L128 23V0M-100 188H-190M100 188H190"/><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#circuit" class="net" stroke="#6affe0"/></g>
+<g fill="#6affe0" class="led"><circle cx="-193" cy="45" r="5"/><circle cx="-131" cy="8" r="5"/><circle cx="194" cy="38" r="5"/><circle cx="128" cy="0" r="5"/><circle cx="-190" cy="188" r="5"/><circle cx="190" cy="188" r="5"/></g>
+<ellipse cy="262" rx="154" ry="11" fill="#050911"/>
+<g class="float"><path d="M-68 116C-68 43 -53 10 0 10S68 43 68 116Q135 209 116 221L80 208Q59 250 0 250T-80 208L-116 221Q-135 209 -68 116Z" fill="#09111f" stroke="#78dbff" stroke-width="4"/>
+<path d="M-49 92C-54 43 -18 35 0 64C18 35 54 43 49 92L68 155H-68Z" fill="#f1f7ff"/>
+<g class="eyes" fill="#111829"><ellipse cx="-21" cy="80" rx="7" ry="12"/><ellipse cx="21" cy="80" rx="7" ry="12"/></g><path d="M-26 105Q0 82 26 105L0 122Z" fill="#ffc05f"/>
+<path d="M-60 237Q-155 193 -136 253L-64 257M60 237Q155 193 136 253L64 257" fill="#ffb648"/>
+<path d="M-104 142Q-106 133 -95 133H95Q106 133 104 142L90 243H-90Z" fill="#192b41" stroke="#86a6c7" stroke-width="3"/><rect x="-112" y="243" width="224" height="12" rx="6" fill="#93afca"/>
+<path d="M-24 175L-7 190L-24 205M0 205H25" stroke="#5effcb" stroke-width="7" fill="none"/><circle cx="74" cy="225" r="4" fill="#5effcb" class="led"/></g></g></svg>
